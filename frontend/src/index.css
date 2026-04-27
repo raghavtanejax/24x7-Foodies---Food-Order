@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #ff5722;
+  --color-primary-dark: #e64a19;
+  --color-secondary: #212121;
+}
+
+body {
+  @apply bg-gray-50 text-gray-900;
+}
